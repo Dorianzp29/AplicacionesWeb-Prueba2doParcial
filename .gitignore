@@ -1,0 +1,16 @@
+# .NET
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
+
+# Angular/Node
+**/node_modules/
+**/dist/
+**/.angular/
+npm-debug.log*
+
+# Entornos locales
+**/appsettings.Development.json
+**/appsettings.Local.json
